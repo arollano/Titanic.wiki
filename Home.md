@@ -1,4 +1,4 @@
-# Práctica 1: Web scraping
+# Práctica 2: Limpieza y validación de los datos
 
 ## Descripción
 
@@ -22,7 +22,7 @@ Las respuestas a las preguntas planteadas se encuentran en el archivo **arollano
 
 ## Recursos
 
-1. Lawson, R. (2015). _Web Scraping with Python_. Packt Publishing Ltd. Chapter 2. Scraping the Data.
-2. Masip,D. (2010). _El lenguaje Python_. Editorial UOC
-3. Subirats,L., Calvo,M. (2019). _Web Scraping_. Editorial UOC
-
+1. Dalgaard, P. (2008). Introductory statistics with R. Springer Science & Business Media.
+2. Vegas, E. (2017). Preprocesamiento de datos. Material UOC.
+3. Gibergans, J. (2017). Regresión lineal múltiple. Material UOC.
+4. Rovira, C. (2008). Contraste de hipótesis. Material UOC.
