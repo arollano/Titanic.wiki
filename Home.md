@@ -16,8 +16,6 @@ La actividad ha sido realizada de por  **Alba Rollano**.
 * **train.csv**: muestra de registros de pasajeros & tripulantes del titanic
 * **titanic_clean.csv**: datos ya preprocesados
 
-`nohup python main.py &`
-
 Las respuestas a las preguntas planteadas se encuentran en el archivo **arollano_Práctica2.pdf** que se encuentra en el directorio principal del repositorio.
 
 ## Recursos
